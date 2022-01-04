@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-		<title>reveal.js</title>
+		<title>Bolts</title>
 
 		<link rel="stylesheet" href="dist/reset.css">
 		<link rel="stylesheet" href="dist/reveal.css">
@@ -29,15 +29,359 @@
 			<section data-markdown data-separator="---" data-separator-vertical="===" data-separator-notes="^Note:">
   			<textarea data-template>
 
-				
 
-<!-- .slide: data-auto-animate -->
-## Thank you! 
-<!-- .slide: data-background="pics/wallpaper.jpg" data-background-size="cover" data-background-position="middle" data-background-transition="slide"} -->
-# ![pencil.png](pics/pencil.png)<!-- .element height="10%" width="10%" -->				
-				
-Note: Speaker notes				
+
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+Note: Hi everyone, today we are going to talk about bolts and rivets.
 ---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+Used to make connections and joints
+Note: Bolts and rivets are a way of making connections and joints.
+---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+### Rivets (older)
+
+### Bolts (newer)
+Note: Rivets are older than bolts.
+---
+<!-- .slide: data-auto-animate --> 
+### Rivets (older)
+
+# ![rivets](pics/rivets.jpeg)<!-- .element height="20%" width="20%" -->
+
+### Bolts (newer)
+
+# ![bolts](pics/bolts.jpg)<!-- .element height="20%" width="20%" -->
+
+Note: The main difference between the two is the threads on the bolt. It used to be expensive to manufacture these bolts, which is why rivets were used in the old days.
+---
+<!-- .slide: data-auto-animate --> 
+### Rivets (older)
+
+# ![riveting](pics/riveting.jpeg)<!-- .element height="50%" width="70%" -->
+
+https://www.cleanpng.com/png-rivet-nut-blacksmith-nietvorgang-bolt-rivet-1354911/
+Note: This is how we rivet two plates together. The rivet is placed through the hole, and then we hammer one end to make it flat.
+---
+<!-- .slide: data-auto-animate --> 
+### Rivets (older)
+
+# ![fire](pics/fire.jpeg)<!-- .element height="50%" width="70%" -->
+
+Note: Sometimes it can be very hard when you use big rivets for construction, so people usually heat up the rivet end to make it easier to hammer.
+---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+### Rivets (older)
+
+### Bolts (newer)
+
+Note: With improvements in manufacturing, bolts are now cheaper to manufacture, which causes the usage of rivets to decline. However, you can can still see some aluminum rivets in your chairs, or some doors. 
+---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+### Shear stress
+
+### Bearing stress
+
+Note: As before, what we are interested in are actually how these connections can fail. 
+---
+<!-- .slide: data-auto-animate --> 
+### Shear stress
+
+# ![Shear-stress](pics/Shear-stress.gif)<!-- .element height="70%" width="70%" -->
+
+### Bearing stress
+
+https://extrudesign.com/bearing-stress-bearing-failure-in-bolts/
+
+Note: In shear, the rivet or bolt will fail when we overstress it.
+---
+<!-- .slide: data-auto-animate --> 
+### Shear stress
+
+### Bearing stress
+
+# ![Bearing-failure](pics/Bearing-failure.gif)<!-- .element height="60%" width="60%" -->
+
+https://extrudesign.com/bearing-stress-bearing-failure-in-bolts/
+
+Note: In bearing failure, the plate will fail instead of the rivet.
+---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+### Shear stress
+
+### Bearing stress
+
+Note: Therefore, when you look at the bolts and rivets, you need to ensure that both the shear stress and bearing stress is ok.
+---
+<!-- .slide: data-auto-animate --> 
+## Bolts and Rivets
+
+### Shear stress
+
+### Bearing stress
+
+### Tensile stress
+
+Note: And just to be safe look at the tensile strength as well.
+---
+## Example
+Note: This is an example question to illustrate this.
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+W=307 mm
+Note: We are given the width, W is 307 mm.
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+
+$t_1$=10 mm
+Note: t1 is 10 mm.
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+
+$t_2$=18 mm
+Note: t2 is 18 mm.
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the rivets,
+
+rivet diameters=24 mm
+Note: rivet diameters are 24 mm.
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the rivets,
+
+$\tau_{allow}$=149 MPa
+Note: the allowable shear stress is 149 MPa
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the rivets,
+
+constant factor, c=3mm
+Note: rivet constant factor, c is 3 mm
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the plate,
+
+$\sigma_y$=266.5 MPa
+Note: For the plate, the yield stress is 266.5 MPa
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the plate,
+
+$(\sigma_b)_{allow}=1.35\sigma_y$
+Note: the bearing stress is 1.35 times the yield stress
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+for the plate,
+
+$(\sigma_t)_{allow}=0.60\sigma_y$
+Note: the tensile stress is 0.60 times the yield stress
+---
+<!-- .slide: data-auto-animate -->  
+# ![fig1](pics/fig1.png)<!-- .element height="70%" width="50%" -->
+Safe load, P = ?
+
+Joint efficiency = ?
+Note: You are asked to calculate the safe load, P which the plate can withstand and the joint efficiency.
+---
+# Solution
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig2.png" data-background-size="300px" data-background-position="right bottom" -->
+The cross section of the rivet,
+
+$A=\frac{\pi d^2}{4}$
+Note: First we calculate the area of one rivet. 
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig2.png" data-background-size="300px" data-background-position="right bottom" -->
+$A=\frac{\pi d^2}{4}$
+
+$A=\frac{\pi\times\left(24\times10^{-3}\right)^2}{4}=4.5239\times10^{-4}\ m^2$
+Note: When we substitute 24 mm into the equation, we get 4.5239 for one rivet
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig2.png" data-background-size="300px" data-background-position="right bottom" -->
+$A=\frac{\pi d^2}{4}$
+
+$A=\frac{\pi\times\left(24\times10^{-3}\right)^2}{4}=4.5239\times10^{-4}\ m^2$
+
+$P=A\tau_{allow}$
+Note: The formula for shear stress is the area times the stress.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig3.png" data-background-size="300px" data-background-position="right bottom" -->
+$A=\frac{\pi d^2}{4}$
+
+$A=\frac{\pi\times\left(24\times10^{-3}\right)^2}{4}=4.5239\times10^{-4}\ m^2$
+
+$P_s=16A\tau_{allow}$
+Note: There is a total of 16 rivets, so the maximum allowable shear stress per rivet is 16 x A x the allowable shear stress.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig3.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_s=16A\tau_{allow}$
+
+$P_s=16\left(4.5239\times10^{-4}\right)\left(149\times10^6\right)=1078$ kN
+Note: We substitute in the numbers we know and we get 1078 kN.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig4.png" data-background-size="300px" data-background-position="right bottom" -->
+Bearing stress acts on the plates.
+
+$P_b=n\left(d\times t_2\right)\left(\sigma_b\right)_{allow}$
+
+$P_s=16\left(4.5239\times10^{-4}\right)\left(149\times10^6\right)=1078$ kN
+Note: The bearing stress acts on the plate and follows this formula.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig4.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_b=n\left(d\times t_2\right)\left(\sigma_b\right)_{allow}$
+
+$P_b=8\left(24\times10^{-3}\right)\left(18\times10^{-3}\right)\left(1.35\times266.5\times10^6\right)$
+Note: In this case n is only 8 because we consider the left and right side separately.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig4.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_b=n\left(d\times t_2\right)\left(\sigma_b\right)_{allow}$
+
+$P_b=8\left(24\times10^{-3}\right)\left(18\times10^{-3}\right)\left(1.35\times266.5\times10^6\right)$
+
+$P_b=1243$ kN
+Note: Substituting these values gives us a Pb of 1243 kN
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+Effective plate width,
+
+$W_{nett}=W-n(d+c)$
+
+Note: Lastly we need to calculate the tensile load that the plate can withstand. In this case the constant factor is added into the diameter of the rivet. This constant factor is usually used in bolts, where the thread takes up a bit of the hole. Or in rivets where the rivets are forced into the hole.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+Effective plate width,
+
+$W_{nett}=W-n(d+c)$
+
+$W_{nett}=307-4\left(24+3\right)=199$ mm
+
+Note: When we include the variables, we get a nett width of 199 mm. 
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+$W_{nett}=307-4\left(24+3\right)=199$ mm
+
+$A_{nett}=W_{nett}\times t_2$ 
+
+Note: The area taking into account the holes is just W nett times t2
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+$A_{nett}=W_{nett}\times t_2$ 
+
+$A_{nett}=199\times10^{-3}\left(18\times10^{-3}\right)$
+ 
+$A_{nett}=3.582\times10^{-3}\ m^2$
+Note: Once we type this into a calculator we get 3.582.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+$A_{nett}=3.582\times10^{-3}\ m^2$
+
+$P_t=A_{nett}(\sigma_t)=A_{nett}(0.60\sigma_y)$
+Note: The allowable tensile force is calculated based on this area.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_t=A_{nett}(\sigma_t)=A_{nett}(0.60\sigma_y)$
+
+$P_t=3.582\times10^{-3}(0.60)(266.5\times10^6)$
+
+$P_t=573$ kN
+Note: Which gives us an allowable Pt of 573 kN.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_t=573$ kN
+
+$P_b=1243$ kN
+
+$P_s=1078$ kN
+Note: We compare all three values that we have so far.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig5.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_t=573$ kN
+
+$P_b=1243$ kN
+
+$P_s=1078$ kN
+
+$P_{min}=P_t=573$ kN
+Note: The lowest value is Pt. which indicates that the maximum load that this joint can withstand is only 573 kN.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+Joint efficiency = ?
+Note: The next question asks about joint efficiency.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+$W_{nett}=W-n(d+c)$
+
+$P_g=A_g\times0.60\sigma_y$
+Note: Remember the nett area calculations we did earlier? The joint efficiency here refers to the difference if we did not use the constant factor.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_g=A_g\times0.60\sigma_y$
+
+$P_g=W\times t_2 \times0.60\sigma_y$
+Note: Instead of using the nett width, we use the width directly.
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_g=W\times t_2 \times0.60\sigma_y$
+
+$P_g=(307\times10^{-3})(18\times10^{-3})\times0.60(266.5\times10^6)$
+
+$P_g=884$ kN
+Note: We calculate this as a P of 884 kN
+---
+<!-- .slide: data-auto-animate -->  
+<!-- .slide: data-background="pics/fig1.png" data-background-size="300px" data-background-position="right bottom" -->
+$P_g=884$ kN
+
+$\eta=\frac{P_t}{P_g}=\frac{573}{884}\times 100$%
+
+$\eta=64.82$%
+
+Note: The efficiency is just 573 over 884 or 65 %.
+---
+# Thank you!
+
+Note: And that is it for this week. Try the example in the assignment and let me know if you have any problems.
 
 
 
